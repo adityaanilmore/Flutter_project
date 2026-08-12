@@ -1,0 +1,55 @@
+name: travel_sync
+description: "TravelSync — Discover and plan trips with travel buddies."
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+dependencies:
+  animated_text_kit: ^4.2.2
+  cloud_firestore: ^5.6.0
+  firebase_auth: ^5.5.0
+  firebase_core: ^3.15.0
+  firebase_storage: ^12.4.9
+  flutter:
+    sdk: flutter
+  font_awesome_flutter: ^10.8.0
+  google_fonts: ^6.2.1
+  image_picker: ^1.1.2
+  intl: ^0.19.0
+  palette_generator: ^0.3.3+4
+  shared_preferences: ^2.3.2
+  uuid: ^4.5.1
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - "assets/adventure heavens.jpeg"
+    - "assets/Beach Escapes.jpg"
+    - "assets/citybreaks.jpg"
+    - "assets/Cultural Journeys.jpg"
+    - "assets/desert landscapes.jpeg"
+    - "assets/food wine trails.jpg"
+    - "assets/historical landmarks.jpg"
+    - "assets/island.jpeg"
+    - "assets/lakeside retreats.jpeg"
+    - "assets/Mountain Retreats.jpg"
+    - "assets/nature reserves.jpeg"
+    - "assets/romantic gateaways.jpeg"
+    - "assets/snowy escapes.jpeg"
+    - "assets/spiritual journey.jpeg"
+    - "assets/tropical rainforests.jpeg"
+    - "assets/blank image icon.png"
+    - "assets/no message icon.webp"
+    - "assets/landingIcon.gif"
+    - "assets/bed0c27c689d97aca9be2214585985de.jpeg"
+    - "assets/8d578b5f8dbeba5f2769f6f4cec4a264.jpeg"
+    - "assets/1decf1f5b7331af1e37b270466fc58ab.jpeg"
+
